@@ -17,7 +17,7 @@ window every time you start a session.
 Seamless Multi-Model Collaboration on One File: Because your document lives
 locally, you can draft an idea with Google Gemini, switch the dropdown in
 the exact same tab to Claude Sonnet to critique it, and finish editing
-offline with Ollama—all on the same file.
+offline with Ollama all on the same file.
 Full Ownership & Portability: Your work is saved as standard Markdown/Text
 with lightweight <!-- [ AI: model ] --> and <!-- [ /AI ] --> tags, ready to
 open in VS Code, Git, Obsidian, or any text editor.
