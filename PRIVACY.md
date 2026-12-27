@@ -2,7 +2,7 @@
 
 **Last updated:** December 2026
 
-**AI Notepad (`ai-notepad`)** is a local-first desktop application. We do not operate any cloud servers, collect analytics, track usage, or transmit your personal data to the developer.
+**AI Notepad Local** is a local-first desktop application. We do not operate any cloud servers, collect analytics, track usage, or transmit your personal data to the developer.
 
 ## 1. Local Document Storage
 All notes, drafts, and `.md` / `.txt` files you create or edit remain strictly on your local Windows device.
