@@ -92,13 +92,14 @@ claude-sonnet-4-5, deepseek/deepseek-chat, or qwen2.5-coder).
 Enter an optional Display Label (e.g., DeepSeek V3 (OpenRouter)).
 Click Add / Save Model. It is immediately selected and saved for future
 sessions. You can remove outdated models anytime from the same list.
+
 OS-Encrypted API Keys & Secrets Storage
 Your API keys are protected at the operating-system level rather than stored as
 plain-text files:
 Windows Credential Manager Integration: When running on Windows, AI Notepad
 Local encrypts and stores your Gemini, OpenAI, Anthropic, and OpenAI-Compatible
 API keys directly inside the native Windows Credential Manager
-(com.ainotepadlocal.app).
+(com.asmuka.ainotepadlocal).
 
 Automatic Legacy Migration & Status Badge: If you previously saved keys in
 local storage or an earlier version, AI Notepad Local automatically migrates
